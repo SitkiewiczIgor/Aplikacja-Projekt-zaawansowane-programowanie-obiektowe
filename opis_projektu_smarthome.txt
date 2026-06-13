@@ -1,0 +1,27 @@
+Tytuł: System Inteligentnego Domu (Smart Home IoT)
+
+
+### O projekcie
+Aplikacja jest asynchronicznym symulatorem domowego centrum dowodzenia (Smart Home Hub). Stanowi zaawansowany przykład wykorzystania paradygmatów programowania obiektowego (OOP) w Pythonie, pokrywając 12 kluczowych zagadnień projektowych.
+
+### Architektura i realizacja wymogów:
+1. Klasy i Dziedziczenie: Zdefiniowano klasę bazową `SmartDevice` oraz dziedziczącą po niej klasę `SmartThermostat` posiadającą unikalne dla siebie parametry.
+
+2. Konstruktory: Wykorzystano metody `__init__` do poprawnego inicjalizowania stanu początkowego urządzeń.
+
+3. Właściwości i Indeksatory: Zmiany stanu (np. włączenie urządzenia) odbywają się przez `@property` i settery. Hub domowy pozwala na dostęp do konkretnych urządzeń za pomocą nawiasów kwadratowych, implementując metodę `__getitem__` (Indeksator).
+
+4. Składowe Statyczne: Klasa bazowa zlicza każdą zarejestrowaną instancję urządzenia za pomocą zmiennej statycznej oraz posiada odpowiednią do jej odczytu metodę klasy (`@classmethod`).
+
+5. Abstrakcja i Polimorfizm: Urządzenia dziedziczą po abstrakcyjnej klasie bazowej `IControllable` (moduł `abc`). Wymusza to implementację metody `operate()`, która zachowuje się inaczej (polimorficznie) dla lampy i dla termostatu.
+
+6. Typy ogólne (Generics): Centrum zarządzania (`SmartHomeHub`) zostało opartekoncept typów generycznych (`Generic[T]`), by móc elastycznie operować na listach urządzeń.
+
+7. Delegacje / Zdarzenia: Zaimplementowano mechanizm subskrypcji. Po dodaniu nowego sprzętu do Huba, automatycznie wywoływane są funkcje z podpiętej listy callbacków (logowanie zdarzeń systemu).
+
+8. Przeciążanie operatorów: Zdefiniowano operator dodawania (`__add__`), który w szybki sposób pozwala zsumować fizyczny pobór mocy dwóch niezależnych urządzeń.
+
+9. Refleksja: Program potrafi dokonać auto-inspekcji własnego kodu. Zbudowana funkcja parsuje i wypisuje nazwy metod i wartości pól podanego obiektu w trakcie runtime'u.
+
+10. Programowanie asynchroniczne: Symulacja aktualizacji oprogramowania urządzeń działa w sposób współbieżny i nieblokujący, dzięki wykorzystaniu najnowszych możliwości biblioteki `asyncio`.
+
