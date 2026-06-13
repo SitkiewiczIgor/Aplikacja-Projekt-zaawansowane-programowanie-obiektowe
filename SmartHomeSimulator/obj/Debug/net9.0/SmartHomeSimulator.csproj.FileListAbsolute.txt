@@ -1,0 +1,14 @@
+D:\programowaniefunkcyjne\SmartHomeSimulator\bin\Debug\net9.0\SmartHomeSimulator.exe
+D:\programowaniefunkcyjne\SmartHomeSimulator\bin\Debug\net9.0\SmartHomeSimulator.deps.json
+D:\programowaniefunkcyjne\SmartHomeSimulator\bin\Debug\net9.0\SmartHomeSimulator.runtimeconfig.json
+D:\programowaniefunkcyjne\SmartHomeSimulator\bin\Debug\net9.0\SmartHomeSimulator.dll
+D:\programowaniefunkcyjne\SmartHomeSimulator\bin\Debug\net9.0\SmartHomeSimulator.pdb
+D:\programowaniefunkcyjne\SmartHomeSimulator\obj\Debug\net9.0\SmartHomeSimulator.GeneratedMSBuildEditorConfig.editorconfig
+D:\programowaniefunkcyjne\SmartHomeSimulator\obj\Debug\net9.0\SmartHomeSimulator.AssemblyInfoInputs.cache
+D:\programowaniefunkcyjne\SmartHomeSimulator\obj\Debug\net9.0\SmartHomeSimulator.AssemblyInfo.cs
+D:\programowaniefunkcyjne\SmartHomeSimulator\obj\Debug\net9.0\SmartHomeSimulator.csproj.CoreCompileInputs.cache
+D:\programowaniefunkcyjne\SmartHomeSimulator\obj\Debug\net9.0\SmartHomeSimulator.dll
+D:\programowaniefunkcyjne\SmartHomeSimulator\obj\Debug\net9.0\refint\SmartHomeSimulator.dll
+D:\programowaniefunkcyjne\SmartHomeSimulator\obj\Debug\net9.0\SmartHomeSimulator.pdb
+D:\programowaniefunkcyjne\SmartHomeSimulator\obj\Debug\net9.0\SmartHomeSimulator.genruntimeconfig.cache
+D:\programowaniefunkcyjne\SmartHomeSimulator\obj\Debug\net9.0\ref\SmartHomeSimulator.dll
